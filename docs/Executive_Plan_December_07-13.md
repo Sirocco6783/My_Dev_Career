@@ -18,8 +18,8 @@
 
 | Block | Task | Checkpoint |
 | :--- | :--- | :--- |
-| Block 1 | PE2 — 3.4.1.1 + 3.4.1.2 (Introduction to methods) | Understand what a method is and how it works |
-| Block 2 | PE2 — 3.4.1.3 + 3.4.1.4 (Methods: parameters and properties) | Understand how methods change object properties |
+| Block 1 | PE2 — 3.4.1.1 + 3.4.1.2 (Introduction to methods) | Understand what a method is and how it works - Completed on December 7, 2026. |
+| Block 2 | PE2 — 3.4.1.3 + 3.4.1.4 (Methods: parameters and properties) | Understand how methods change object properties - Completed on December 7, 2026. |
 | Block 3 | PE2 — 3.4.1.5 + 3.4.1.6 (Methods: continued) | Write a class with methods that change state |
 | Block 4 | PE2 — 3.4.1.7 + 3.4.1.8 (Methods: continued) | Understand calling methods inside a class |
 | Block 5 | PE2 — 3.4.1.9 + 3.4.1.10 (Methods: conclusion) | Understand how methods interact with objects |
