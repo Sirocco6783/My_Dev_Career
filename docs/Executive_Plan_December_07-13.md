@@ -20,7 +20,7 @@
 | :--- | :--- | :--- |
 | Block 1 | PE2 — 3.4.1.1 + 3.4.1.2 (Introduction to methods) | Understand what a method is and how it works - Completed on December 7, 2026. |
 | Block 2 | PE2 — 3.4.1.3 + 3.4.1.4 (Methods: parameters and properties) | Understand how methods change object properties - Completed on December 7, 2026. |
-| Block 3 | PE2 — 3.4.1.5 + 3.4.1.6 (Methods: continued) | Write a class with methods that change state |
+| Block 3 | PE2 — 3.4.1.5 + 3.4.1.6 (Methods: continued) | Write a class with methods that change state -  Completed on December 8, 2026. |
 | Block 4 | PE2 — 3.4.1.7 + 3.4.1.8 (Methods: continued) | Understand calling methods inside a class |
 | Block 5 | PE2 — 3.4.1.9 + 3.4.1.10 (Methods: conclusion) | Understand how methods interact with objects |
 | Block 6 | PE2 — 3.4.1.11 Section Summary | Complete Exercise 1, 2, 3 |
