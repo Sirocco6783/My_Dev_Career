@@ -23,8 +23,8 @@
 | Block 3 | PE2 — 3.4.1.5 + 3.4.1.6 (Methods: continued) | Write a class with methods that change state -  Completed on December 8, 2026. |
 | Block 4 | PE2 — 3.4.1.7 + 3.4.1.8 (Methods: continued) | Understand calling methods inside a class - Completed on December 9, 2026. |
 | Block 5 | PE2 — 3.4.1.9 + 3.4.1.10 (Methods: conclusion) | Understand how methods interact with objects - Completed on December 9, 2026. |
-| Block 6 | PE2 — 3.4.1.11 Section Summary | Complete Exercise 1, 2, 3 |
-| Block 7 | PE2 — 3.4.1.12 LAB: The Timer class | Write the Timer class |
+| Block 6 | PE2 — 3.4.1.11 Section Summary | Complete Exercise 1, 2, 3 - Completed on December 10, 2026. |
+| Block 7 | PE2 — 3.4.1.12 LAB: The Timer class | Write the Timer class - Completed on December 10, 2026. |
 | Block 8 | PE2 — 3.4.1.13 LAB: Days of the week | Write the Days of the week class |
 
 ---
