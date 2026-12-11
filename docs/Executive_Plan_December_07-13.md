@@ -25,7 +25,7 @@
 | Block 5 | PE2 — 3.4.1.9 + 3.4.1.10 (Methods: conclusion) | Understand how methods interact with objects - Completed on December 9, 2026. |
 | Block 6 | PE2 — 3.4.1.11 Section Summary | Complete Exercise 1, 2, 3 - Completed on December 10, 2026. |
 | Block 7 | PE2 — 3.4.1.12 LAB: The Timer class | Write the Timer class - Completed on December 10, 2026. |
-| Block 8 | PE2 — 3.4.1.13 LAB: Days of the week | Write the Days of the week class |
+| Block 8 | PE2 — 3.4.1.13 LAB: Days of the week | Write the Days of the week class - Completed on December 11, 2026.  |
 
 ---
 
