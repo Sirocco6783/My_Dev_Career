@@ -22,7 +22,7 @@
 | Block 2 | PE2 — 3.4.1.15 LAB: Triangle | Write the Triangle class using composition - Completed on December 14, 2026. |
 | Block 3 | PE2 — 3.5.1.1 + 3.5.1.2 (Inheritance: why and how) | Understand the basics of inheritance - Completed on December 15, 2026. |
 | Block 4 | PE2 — 3.5.1.3 + 3.5.1.4 (Inheritance: `isinstance`, `issubclass`) | Learn how to check class relationships - Completed on December 16, 2026 |
-| Block 5 | PE2 — 3.5.1.5 + 3.5.1.6 (Inheritance: `super()`) | Understand how to call parent methods |
+| Block 5 | PE2 — 3.5.1.5 + 3.5.1.6 (Inheritance: `super()`) | Understand how to call parent methods - Completed on December 17, 2026 |
 | Block 6 | PE2 — 3.5.1.7 + 3.5.1.8 (Inheritance: multiple inheritance) | Understand multiple inheritance |
 
 ---
