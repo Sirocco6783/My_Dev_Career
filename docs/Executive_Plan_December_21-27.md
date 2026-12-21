@@ -18,7 +18,7 @@
 
 | Block | Task | Checkpoint |
 | :--- | :--- | :--- |
-| Block 1 | PE2 — 3.5.1.11 + 3.5.1.12 (Inheritance: continuation) | Understand how inheritance works with methods |
+| Block 1 | PE2 — 3.5.1.11 + 3.5.1.12 (Inheritance: continuation) | Understand how inheritance works with methods - Completed on December 21, 2026 |
 | Block 2 | PE2 — 3.5.1.13 + 3.5.1.14 (Inheritance: continuation) | Understand overriding methods |
 | Block 3 | PE2 — 3.5.1.15 + 3.5.1.16 (Inheritance: continuation) | Understand `isinstance` and `issubclass` in practice |
 | Block 4 | PE2 — 3.5.1.17 + 3.5.1.18 (Inheritance: continuation) | Understand multiple inheritance |
