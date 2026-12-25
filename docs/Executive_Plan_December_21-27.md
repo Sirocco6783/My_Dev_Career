@@ -22,8 +22,8 @@
 | Block 2 | PE2 — 3.5.1.13 + 3.5.1.14 (Inheritance: continuation) | Understand overriding methods - Completed on December 22, 2026 |
 | Block 3 | PE2 — 3.5.1.15 + 3.5.1.16 (Inheritance: continuation) | Understand `isinstance` and `issubclass` in practice - Completed on December 23, 2026 |
 | Block 4 | PE2 — 3.5.1.17 + 3.5.1.18 (Inheritance: continuation) | Understand multiple inheritance - Completed on December 24, 2026 |
-| Block 5 | PE2 — 3.5.1.19 (Inheritance: conclusion) | Summarize the inheritance section |
-| Block 6 | PE2 — 3.5.1.20 + 3.5.1.21 (MRO — Method Resolution Order) | Understand how Python resolves methods |
+| Block 5 | PE2 — 3.5.1.19 (Inheritance: conclusion) | Summarize the inheritance section - Completed on December 25, 2026 |
+| Block 6 | PE2 — 3.5.1.20 + 3.5.1.21 (MRO — Method Resolution Order) | Understand how Python resolves methods - Completed on December 25, 2026 |
 | Block 7 | PE2 — 3.5.1.22 Section Summary 1/2 | Complete exercises |
 | Block 8 | PE2 — 3.5.1.23 Section Summary 2/2 | Complete exercises |
 
