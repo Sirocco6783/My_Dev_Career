@@ -18,7 +18,7 @@
 
 | Block | Task | Checkpoint |
 | :--- | :--- | :--- |
-| Block 1 | PE2 — 3.6.1.1 + 3.6.1.2 (Exceptions once again) | Understand `else` in `try-except` |
+| Block 1 | PE2 — 3.6.1.1 + 3.6.1.2 (Exceptions once again) | Understand `else` in `try-except` - Completed on December 28, 2026 |
 | Block 2 | PE2 — 3.6.1.3 + 3.6.1.4 (Exceptions once again) | Understand `finally` |
 | Block 3 | PE2 — 3.6.1.5 + 3.6.1.6 (Exceptions once again) | Understand `raise` and custom exceptions |
 | Block 4 | PE2 — 3.6.1.7 + 3.6.1.8 (Exceptions once again) | Understand exception hierarchy |
