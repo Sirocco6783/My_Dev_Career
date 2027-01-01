@@ -17,4 +17,4 @@ My learning path and strategic plans are documented in the [docs](./docs) folder
 ## 🛠️ Tech Stack & Tools
 - **Language:** Python
 - **Environment:** VS Code, Git, GitHub
-- **Currently learning:** Object-Oriented Programming (OOP), Exception Handling.
+- **Currently learning:** Python Essentials PE 2 Module 4 (Miscellaneous)
