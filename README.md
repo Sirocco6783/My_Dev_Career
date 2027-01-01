@@ -10,7 +10,7 @@ My learning path and strategic plans are documented in the [docs](./docs) folder
 - [Guide](./docs/Guide.md) — How to use these plans.
 
 ## 📚 Current Focus
-- **Stage 1: Python Foundation**
+- **Module 4: Miscellaneous (Generators, iterators, closures, files)**
 - Completing **Python Essentials 2 (PE2)** on Edube.
 - Building practical projects (CLI tools, algorithms).
 
